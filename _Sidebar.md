@@ -1,4 +1,5 @@
-# My menu
+# Navigation Menu
+
 * [Home][home]
 * [Getting Started][getting_started]
 * [Applet Definition and Configuration][definition_and_configuration]
